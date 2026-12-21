@@ -105,13 +105,13 @@ Load Balancing & Scaling
 
 ---
 
-# 04 — CURRENT PRODUCT WORK — BRIDGETOWN CONSULTING GROUP
+# 04 — PRODUCT WORK — BRIDGETOWN CONSULTING GROUP
 
-**Senior AI Engineer — Bridgetown Consulting Group**
+**Senior AI Engineer — Bridgetown Consulting Group** (May – November 2026)
 
 Bridgetown Consulting Group is a **US recruitment consulting firm**, with four further business units in India — **6com, Techsquare, Hexagon and Archer**.
 
-I build products on both sides of the business: a consumer healthcare product for the US market, and the internal platforms the group runs on.
+I built products on both sides of the business: a consumer healthcare product for the US market, and the internal platforms the group runs on.
 
 ---
 
@@ -1312,7 +1312,7 @@ Serverless  Containers
 
 ## Senior AI Engineer
 ### Bridgetown Consulting Group
-**May 2026 — Present**
+**May 2026 — November 2026**
 
 ### Key Work
 
@@ -2155,12 +2155,12 @@ Logos for the companies, cloud services, and technologies in this portfolio, rea
 | "Built in your cloud account", "access removed and data deleted at the end" | Promise — decide | This is how you say you will work. |
 | "Model providers listed; no training on your data" | Promise — decide | True of the model APIs by default, but you must be able to state which providers. |
 | "Code and IP are yours once paid" | Promise — decide | Needs to match your contract. |
-| "Replies within one business day", "a written update every week", "a demo every two weeks" | Promise — decide | Service levels you must be able to keep alongside a full-time job. |
+| "Replies within one business day", "a written update every week", "a demo every two weeks" | Promise — decide | Service levels you must be able to keep. |
 | "DPA with SCCs (EU), UK IDTA, or a HIPAA BAA where needed" | Promise — decide | Willingness, not a certification. Needs a lawyer before signing any of them. |
 | "Invoices in INR, USD, GBP, EUR or AED · W-8BEN on request" | Promise — decide | Needs the entity, bank and payment rail from the global plan. |
 | Offer names, durations and scope (Sprint, Audit, Pilot, Fractional) | Assumed — check | I proposed these from market research. Prices are deliberately not on the site. |
 | Free "AI Visibility Snapshot" | Promise — decide | MentionNow is shared with your co-founders; agree it with them. |
-| Working hours: "my core hours 9:30–18:30 IST", "US calls fit my evening" | Assumed — check | Your real availability, especially alongside the day job. |
+| Working hours: "my core hours 9:30–18:30 IST", "US calls fit my evening" | Assumed — check | Your real availability. The Bridgetown job ended on 30 Nov 2026, so recheck these hours. |
 | Logo wall: Bridgetown, Atlas, Walker Sands, Balihans, MentionNow, Masai | Assumed — check | Using a company's logo to market your own services usually needs their permission. |
 | "6 industries with AI shipped" | Assumed — check | My count: healthcare, recruitment/HR, legal, risk & compliance, marketing agency, customer engagement. |
 | Hero: "I build the AI, and the product around it" | Assumed — check | True for the ATS and HRMS, where you did design through deployment. Note the frontend was built by others. |

@@ -164,7 +164,7 @@ Only the first ~70 characters show on mobile and in search, so the role and nich
 ```
 I make LLM systems behave in production: agents, RAG, voice AI and fine-tuned models that stay reliable, measurable and affordable after launch.
 
-Right now I'm a Senior AI Engineer at Bridgetown Consulting Group, building PTBuddy, a physiotherapy app whose AI assistant runs on LangGraph + Gemini with streaming, failover and per-call cost tracking.
+Most recently, as a Senior AI Engineer at Bridgetown Consulting Group (May – Nov 2026), I built PTBuddy, a physiotherapy app whose AI assistant runs on LangGraph + Gemini with streaming, failover and per-call cost tracking.
 ```
 
 **Use the same name, title and one-line description everywhere** (site, LinkedIn, GitHub, X, MentionNow's team page). Consistent wording is what lets search engines and AI answer engines recognise you as one person.
@@ -181,7 +181,7 @@ The homepage is a single scroll that answers, in order: who you are, whether to 
 3. **Selected work (four case-study cards):** PTBuddy · MCP ticket automation · Real-time voice AI · LLaMA 3 legal fine-tune. Each card has the outcome, one number, three decisions and stack tags, and links to its full case study.
 4. **More work:** a compact grid of one-liners: Multi-agent TPRM, Enterprise multimodal RAG, Walker Sands knowledge platform, Document intelligence, Qwen 2.5 deployment, Kollect AI, ShaktyAI agents.
 5. **How I build:** your six principles (section 26), one line each, plus the delivery lifecycle as one horizontal strip. This is where "end-to-end ownership" lives, stated once.
-6. **Beyond the day job:** MentionNow (founder), Masai School (teaching 800+ students), writing and talks. Shows range without looking like five competing jobs.
+6. **Teaching and consulting:** MentionNow (founder), Masai School (teaching 800+ students), writing and talks. Shows range without looking like five competing jobs.
 7. **Experience:** a compact timeline of four roles, with pre-2022 internships on one line and IIT Madras at the root.
 8. **Stack:** logos grouped by what you shipped with in production. No proficiency bars, no percentages.
 9. **Contact:** email, LinkedIn, GitHub and a booking link; "Open to: Senior AI / LLM / Agentic AI roles · Hyderabad or remote".
@@ -197,7 +197,7 @@ The homepage is a single scroll that answers, in order: who you are, whether to 
 | 02 What I build | CUT | The work cards show this better than a list of categories. |
 | 03 How I deliver | MERGE | Becomes the one-line lifecycle strip inside "How I build". |
 | 04 PTBuddy (with Anya) | KEEP | Case study #1, the flagship. The HRMS and the ATS become two more cards. |
-| 05 Current work | MOVE | MentionNow, Masai and ShaktyAI go to "Beyond the day job". The Walker Sands RAG goes to More work. |
+| 05 Current work | MOVE | MentionNow, Masai and ShaktyAI go to "Teaching and consulting". The Walker Sands RAG goes to More work. |
 | 06 TPRM | KEEP | More work card. Promote it to a case study if you find a time-saved number. |
 | 07 Enterprise RAG | KEEP | More work card. Replace "designed to support thousands" with a load-test result. |
 | 08 Voice AI | KEEP | Case study #3. Voice is hot: 22% of a recent YC batch was building with voice (a16z). |
@@ -450,8 +450,6 @@ A screen recording of PTBuddy's weekly program and the Anya assistant, and of a 
     "name": "Srinivas Dharavath",
     "jobTitle": "Senior AI Engineer",
     "description": "(same sentence as the hero)",
-    "worksFor": { "@type": "Organization",
-      "name": "Bridgetown Consulting Group" },
     "alumniOf": { "@type": "CollegeOrUniversity",
       "name": "Indian Institute of Technology Madras" },
     "knowsAbout": ["Agentic AI", "RAG", "Voice AI",
@@ -497,9 +495,9 @@ Your logo library is already built, so v1 uses it. Testimonials and certificatio
 
 | Issue | What to do |
 |---|---|
-| **Five concurrent roles** | Bridgetown, Masai, ShaktyAI, Balihans and MentionNow at once can read as divided focus to a full-time employer. Present one "day job" and a "Beyond the day job" group. Check your employer's policy on outside work before you publish the ShaktyAI and Balihans roles. |
+| **Several concurrent roles** (updated 22 Dec 2026) | Bridgetown ended on 30 Nov 2026. Masai, ShaktyAI, Balihans and MentionNow at once can still read as divided focus. Show past employment in the timeline and keep the rest in a "Teaching and consulting" group. |
 | ~~A six-month gap, Feb–Aug 2024~~ **Resolved 24 Sep 2026** | There is no gap: Bluekyte ran Feb–Dec 2024, straight after Open Data Fabric ended in Feb 2024. The earlier portfolio file had the wrong start month. |
-| **"Senior" for four months** | The title is real. Make the page show senior behaviour to back it: decisions and trade-offs, mentoring (your teaching), owning the full lifecycle, and measuring results. |
+| **"Senior" for seven months** (May – Nov 2026) | The title is real. Make the page show senior behaviour to back it: decisions and trade-offs, mentoring (your teaching), owning the full lifecycle, and measuring results. |
 | **Soft performance claims** | "Designed to support thousands of concurrent users with sub-second response targets" is a goal, not a result. Replace it with what a load test actually measured, or label it clearly as a design target. |
 | **Dated model names** | Keep them in case studies, with dates. They were accurate then. Make the Stack section name model families instead, and let /now show current work. |
 | **Confidential details** | Architecture diagrams, client names and metrics may be covered by NDAs. Anonymise where needed ("a US B2B marketing agency"); it costs almost nothing in credibility. |
@@ -604,7 +602,7 @@ These come from `Next.txt.`. They're kept out of v1 on purpose, and the research
 
 ### Testimonials: ask for five, publish three
 Ask the people who saw your work up close:
-- your Bridgetown lead
+- your former Bridgetown lead
 - your Atlas Systems manager
 - the Walker Sands or Balihans stakeholder
 - the MentionNow client at Intellectyx

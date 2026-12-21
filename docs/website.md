@@ -88,7 +88,7 @@ What is in place (6 Oct 2026):
 
 - **Static HTML**: every word is in the page without JavaScript, which is what GPTBot, ClaudeBot and PerplexityBot read. `robots.txt` names the AI search bots explicitly and points at `sitemap.xml`.
 - **Head**: a 63-character title, a 160-character description, canonical, robots (`max-image-preview:large`), Open Graph and Twitter tags, the share card, a favicon.
-- **Structured data**: WebSite, ProfilePage (dateCreated, dateModified), Person (worksFor, alumniOf, knowsAbout, sameAs, the four engagements as offers, the Calendly schedule action), the MentionNow organisation, and FAQPage. Every fact in the markup is also in the visible text, because answer engines ignore facts that exist only in JSON-LD.
+- **Structured data**: WebSite, ProfilePage (dateCreated, dateModified), Person (alumniOf, knowsAbout, sameAs, the four engagements as offers, the Calendly schedule action), the MentionNow organisation, and FAQPage. Every fact in the markup is also in the visible text, because answer engines ignore facts that exist only in JSON-LD.
 - **Vocabulary**: the About section opens with a third-person paragraph that uses the words people search for (LLM, generative AI, RAG, voice AI, MCP, fine-tuning, consultant, remote, startups) and names every `knowsAbout` term. The hero chips say "LLM agents".
 - **FAQ**: seven question-shaped answers under Terms, mirrored in FAQPage markup. These are the lines an AI engine lifts when someone asks "does he sign NDAs" or "where does the system run".
 - **`llms.txt`**: a short Markdown summary with quotable facts and links to each section. Low measured value, zero cost.
@@ -121,7 +121,8 @@ What the other tools tell you: **Google Search Console** shows search impression
 
 ## Before anything goes public
 
-- [ ] Employment: written consent from Bridgetown for outside consulting, or a leaving date (global plan, section 2)
+- [x] Employment: left Bridgetown, last working day 30 Nov 2026
+- [ ] Check which Bridgetown contract terms continue after leaving: non-solicit, non-compete, confidentiality (global plan, section 2)
 - [ ] Anya: written permission from Bridgetown to show it as a case study
 - [ ] Client logos and names: permission from Walker Sands / Balihans, and from Atlas and Bridgetown for their logos
 - [ ] MentionNow co-founders agree to the free AI Visibility Snapshot offer

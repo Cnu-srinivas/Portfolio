@@ -1,6 +1,6 @@
 # How I Introduce Myself
 
-Last updated: 6 October 2026 · Srinivas Dharavath
+Last updated: 22 December 2026 · Srinivas Dharavath
 
 ## Core facts
 
@@ -9,7 +9,7 @@ Every introduction below is built from the same six facts. Pick the two or three
 | Fact | How to say it in one line |
 | --- | --- |
 | Education | Dual Degree (B.Tech + M.Tech) from IIT Madras in Naval Architecture and Ocean Engineering |
-| Current role | Senior AI Engineer, leading AI product builds end to end |
+| Role | Senior AI Engineer who leads AI product builds end to end. Most recently at Bridgetown Consulting Group (May – Nov 2026) |
 | What I build | LLM-powered conversational agents, multi-agent RAG systems, automated risk management pipelines, real-time voice survey systems |
 | Tools | LangGraph, LangChain, CrewAI, OpenAI APIs, Python, Django REST Framework, Docker, Kubernetes, CI/CD |
 | Cloud | Deep expertise in AWS and Azure, serverless architecture, scalable microservices |
@@ -43,7 +43,7 @@ They want to match you to a role fast. Give them the title, the years, the stack
 
 **If they ask for more**
 
-- Experience in plain words: "I started as a backend and AWS engineer, moved into AI engineering, and now I lead AI product builds as a senior engineer."
+- Experience in plain words: "I started as a backend and AWS engineer, moved into AI engineering, and most recently led AI product builds as a senior engineer."
 - Team fit: "I've worked with product, backend and business teams, and I've taught AI/ML to 800+ students, so I'm comfortable explaining AI to anyone."
 - What you are looking for: say the role type and the work style in one line. Example: "Senior or lead AI engineering roles, remote or hybrid, where I own a product."
 
@@ -57,7 +57,7 @@ Founders want to know if you can ship fast and if you understand their pain. Lea
 
 **30-second intro**
 
-"I'm Srinivas. I'm a Senior AI Engineer and I co-founded MentionNow, an AI visibility platform for brands. My day job is building LLM agents and RAG systems that go live, not just demos. I've built conversational agents, multi-agent pipelines and a real-time voice survey system, all on AWS and Azure. I like working with founders because I've sat on both sides: writing the code and worrying about the product."
+"I'm Srinivas. I'm a Senior AI Engineer and I co-founded MentionNow, an AI visibility platform for brands. I build LLM agents and RAG systems that go live, not just demos. I've built conversational agents, multi-agent pipelines and a real-time voice survey system, all on AWS and Azure. I like working with founders because I've sat on both sides: writing the code and worrying about the product."
 
 **If they ask for more**
 
@@ -227,7 +227,7 @@ The same six facts, in a different order, make every version above. Use these ru
 3. **Match their language.** Technical person: name the tools. Business person: name the outcome. If unsure, say the outcome first and the tool second.
 4. **Finish with a question.** An introduction that ends in a question starts a conversation. One that ends in a credential starts an awkward pause.
 5. **Keep the ship-design story short.** "I studied naval architecture, then moved to AI" is enough. It makes you memorable. The full story is for a second meeting.
-6. **Say "at my current company" for employer projects.** Describe what you built, not the client names, unless you have permission.
+6. **Say "at my previous company" for employer projects.** Describe what you built, not the client names, unless you have permission.
 7. **Never read from the script.** Learn the shape, not the words: name, credential, what you build, question.
 
 **Three-step practice:** say the default 10-second line out loud. Add one project. Add one question. Stop. That is a complete introduction for any room.

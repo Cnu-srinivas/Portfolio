@@ -47,22 +47,25 @@
 
 ---
 
-## 2. Clear this first — your employment contract decides what's allowed
+## 2. Clear this first — what still applies after leaving Bridgetown
 
-### Your employer sells the same thing you want to sell
-Bridgetown Consulting Group is a US recruitment consulting firm, and its own website also offers custom AI development, NLP, chatbots, predictive modelling and computer vision, focused on healthcare, finance, e-commerce and logistics. Selling AI services to clients of your own competes with it directly. That makes this the first thing to settle, before the site says "Book a call".
+> **Update, 22 Dec 2026:** you no longer work at Bridgetown Consulting Group. Your last working day was 30 Nov 2026. You no longer need consent for outside work as an employee, but some contract terms can continue after you leave.
 
-- **Your contract decides, not a law.** India has no law banning moonlighting by office employees. But Indian courts generally enforce non-compete, non-solicit and confidentiality duties while you're employed, and a 3-year client non-solicit clause has been upheld even after exit (Madras High Court).
-- **If your contract is governed by New Jersey law**, the NJ Supreme Court has held that an employee may not solicit the employer's customers or secretly compete while still employed.
-- **Work made as an employee belongs to the employer** (Copyright Act s.17). Depending on your IP clause, that can include after-hours work.
-- **PTBuddy, the HRMS and the ATS are all Bridgetown work.** Using any of them as a case study to sell your own services needs Bridgetown's written permission, and the internal systems are more sensitive than the app: name the business units only if Bridgetown agrees. Describe Atlas and Bluekyte work at résumé level, with clients anonymised and no confidential detail.
-- **It gets noticed.** Wipro fired about 300 staff for moonlighting in 2022. Parallel jobs show up in provident-fund (EPFO/UAN) records. Infosys now allows outside work only with prior manager and HR consent, in personal time, and never for competitors or clients.
+### Your former employer sells the same thing you want to sell
+Bridgetown Consulting Group is a US recruitment consulting firm, and its own website also offers custom AI development, NLP, chatbots, predictive modelling and computer vision, focused on healthcare, finance, e-commerce and logistics. So check your contract and exit papers before outreach starts.
 
-### Two safe paths
-- **Get written consent** from your manager and HR. It should name the scope of work, exclude all Bridgetown clients, prospects and competing lines, confirm you'll use no company time, devices or data, and confirm you own your IP, including MentionNow.
-- **Or build everything that isn't selling now**, and take clients from the day you leave. That means the site, writing, testimonials, network and legal setup.
+- **Non-solicit and non-compete.** Look for clauses that run after the leaving date, and for how long. A 3-year client non-solicit clause has been upheld in India even after exit (Madras High Court). If the contract is governed by New Jersey law, ask the lawyer how that changes things.
+- **Confidentiality.** Don't use or share Bridgetown's code, data, documents, client lists or pricing.
+- **Work made as an employee belongs to the employer** (Copyright Act s.17). Don't reuse code from PTBuddy, the HRMS or the ATS in client projects.
+- **PTBuddy, the HRMS and the ATS are all Bridgetown work.** Using any of them as a case study to sell your own services still needs Bridgetown's written permission, and the internal systems are more sensitive than the app: name the business units only if Bridgetown agrees. Describe Atlas and Bluekyte work at résumé level, with clients anonymised and no confidential detail.
 
-Either way, **[Lawyer]** have a lawyer read the contract. Your existing side roles (Masai, ShaktyAI, Balihans, MentionNow) may need the same disclosure. Keep the consulting business on your own laptop, email and accounts, including AI tools.
+### Before outreach starts
+- [ ] **[Lawyer]** Have a lawyer read the contract and exit papers for terms that continue after 30 Nov 2026
+- [ ] Ask Bridgetown for written permission to use the case studies and logo
+- [ ] Return or delete any Bridgetown data, code and account access you still have
+- [ ] Put Bridgetown's clients and prospects on a do-not-contact list
+
+Keep the consulting business on your own laptop, email and accounts, including AI tools.
 
 ---
 
@@ -95,9 +98,9 @@ These are where you have shipped proof and where spending is highest. Healthcare
 2. **Risk, compliance & fintech**: TPRM, document intelligence
 3. **Legal**: LLaMA fine-tune, Counsello, document chat
 4. **Agencies & professional services**: Walker Sands knowledge platform, MentionNow
-5. **Recruitment & HR tech**: the ATS and HRMS you are building now
+5. **Recruitment & HR tech**: the ATS and HRMS you built at Bridgetown
 
-Build an industry page only once it has a real case study behind it. Google penalises thin template pages ("scaled content abuse"). While you're employed, healthcare and finance overlap with Bridgetown's own focus (see section 2).
+Build an industry page only once it has a real case study behind it. Google penalises thin template pages ("scaled content abuse"). Healthcare and finance overlap with Bridgetown's own focus, so check your post-exit terms first (see section 2).
 
 ---
 
@@ -337,7 +340,8 @@ New FEMA regulations for exporting goods and services take effect on 1 Oct 2026.
 It runs alongside the blueprint's 30-day build. The targets are goals to steer by, not forecasts.
 
 ### Days 1–15 — Clear the ground
-- [ ] Read your employment contract; get written permission or set a switch date
+- [x] Leave Bridgetown: last working day 30 Nov 2026
+- [ ] Check which contract terms continue after leaving (section 2)
 - [ ] Decide: clients-first site, and your weekly capacity
 - [ ] Meet a CA: entity, GST LUT, payments
 - [ ] Ask for 3 testimonials
@@ -369,8 +373,8 @@ It runs alongside the blueprint's 30-day build. The targets are goals to steer b
 | # | Decision | Recommendation |
 |---|---|---|
 | 1 | What is the site for: clients or jobs? | **Clients.** A page that says both "hire me full-time" and "buy my services" convinces neither reader. Keep job signals on LinkedIn. |
-| 2 | Your current employment | **Required before outreach.** Get written permission for outside consulting, or pick a date to go independent. Everything else waits on this. |
-| 3 | Capacity: part-time or full-time independent? | **Shapes every offer.** Next to a full-time job you have perhaps 12–15 hours a week. That fits one Sprint, Audit or retainer at a time, not a 6-week pilot. Stretch the timelines, or go full-time. |
+| 2 | Your employment | **Settled: you left Bridgetown on 30 Nov 2026.** Before outreach, check the terms that continue after exit and get permission for the case studies (section 2). |
+| 3 | Capacity: part-time or full-time independent? | **Shapes every offer.** The Bridgetown job no longer limits your hours. Decide your weekly capacity: full-time independent work fits a 6-week pilot; at 12–15 hours a week, take one Sprint, Audit or retainer at a time. |
 | 4 | Testimonials in v1? | **Yes, 2–3.** For client acquisition they're the strongest trust signal after referrals. |
 | 5 | Brand: your name, or a studio name? | **Your name now.** Buyers are hiring you, and your name carries the IIT Madras and MentionNow story. A studio name can come when you hire. |
 | 6 | MentionNow as a door-opener | **Agree with co-founders.** The AI Visibility Snapshot helps both businesses, but it's a shared company asset. |
@@ -383,6 +387,7 @@ It runs alongside the blueprint's 30-day build. The targets are goals to steer b
 | Date | What changed | Result |
 |---|---|---|
 | 2026-09-22 | Global plan created. Starting point: client-readiness 2.6/10; no offers, no trust page, no lead channels | — |
+| 2026-11-30 | Last working day at Bridgetown Consulting Group | Free of employee limits on outside work; post-exit terms still to be checked |
 | | | |
 
 ---
