@@ -1,0 +1,149 @@
+\documentclass{resume} % Use the custom resume.cls style
+
+\usepackage[left=0.4 in,top=0.4in,right=0.4 in,bottom=0.4in]{geometry} % Document margins
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}} 
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+\name{Srinivas Dharavath} % Your name
+% You can merge both of these into a single line, if you do not have a website.
+
+\address{{IIT Madras} \\ \href{mailto:dsrinivas360@gmail.com}{dsrinivas360@gmail.com} \\ \href{https://www.linkedin.com/in/srinivas77777/}{LinkedIn} \\ {pH: +91 9182636024} }  %
+
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+% TECHINICAL STRENGTHS	
+%----------------------------------------------------------------------------------------
+\begin{rSection}{SKILLS}
+
+\begin{tabular}{ @{} >{\bfseries}l @{\hspace{6ex}} l }
+& Python,OOPs,ORM,SQL,PowerBI,Git, Docker,Kubernetes,CI/CD,Django Rest Framework,AWS Services,\\
+& Lambda,API gateway,Cognito,SQS,Pinpoint,Kinesis,S3,EC2,RDS,AWS Bedrock,Azure Cognitive Services,\\
+& Azure Container Registry (ACR),Azure Container Apps (ACA),pandas,numpy,matplotlib,scikit-learn,\\
+& statsmodel, EDA\textsuperscript{2}, NLP,LLM\textsuperscript{3} Training, RAG\textsuperscript{4}, Huggingface,CrewAI,Agno,LangGraph,LangChain, MCP\textsuperscript{5}\\
+\end{tabular}
+\end{rSection}
+
+\begin{rSection}{EXPERIENCE}
+%-------------------------------------------------------------------------------------------------------
+
+\textbf{Senior AI Engineer} - Bridgetown Consulting Group \hfill May 2026 - Nov 2026\\
+\textbf{Built an AI-Powered Recruitment Automation \& Custom ATS Platform}
+\begin{itemize}
+    \itemsep -3pt {}
+    \item Built LangGraph/LangChain agents that take a job requirement, source matching profiles from CEIPAL and LinkedIn, shortlist candidates, and tailor resumes, \textbf{cutting recruiter time on this work from \textasciitilde70\% to \textasciitilde10\%}.
+    \item Developed a custom ATS with AI-powered document verification across the submission pipeline, also used by the immigration/OPT team for document review; deployed on Azure via CI/CD.
+\end{itemize}
+
+\textbf{Built ``Anya'' - an AI Health \& Rehab Agent}
+\begin{itemize}
+    \itemsep -3pt {}
+    \item Developed a conversational AI agent using LangGraph and Gemini 2.5 Flash, with conversation memory, multi-model failover, and AI-driven personalization that ranks rehab programs from each user's questionnaire and medical context.
+\end{itemize}
+
+\textbf{AI/ML Engineer} - Atlas Systems (Bengaluru, India) \hfill Dec 2024 - May 2026\\
+ \textbf{Developed a Multi-Agent System for Automated Third-Party Risk Management (TPRM)}
+ \begin{itemize}
+    \itemsep -3pt {} 
+     \item Automated end-to-end TPRM (Inherent Assessment, Residual Assessment, Vendor Response Validation) with risk identification, control mapping, and compliance validation, streamlining client–vendor workflows and reducing manual effort.
+    \item Integrated CrewAI tools — FileReadTool for extraction, FirecrawlSearchTool/ScrapeWebsiteTool for web-based compliance validation, and RagTool for real-time structured/unstructured analysis — enabling accurate decision-making.
+     \item Built a scalable framework with QA agents ensuring quality and consistency across workflows, automating tailored risk-mitigation strategies and supporting regulatory adherence.
+\end{itemize}
+
+\textbf{Developed a Realtime Automated Voice Survey System using Twilio and OpenAI}
+\begin{itemize}
+    \itemsep -3pt {}
+    \item Implemented Twilio outbound voice calls (caller ID, fallback URLs, call-status tracking) for automated customer interaction.
+    \item Established a real-time WebSocket connection between Twilio and the OpenAI Realtime API for media streaming, with dynamic prompt-driven questioning, response validation, and graceful interruption handling.
+    \item Tuned model parameters (turn detection, audio formats, voice, transcription, language) to optimize responsiveness.
+ \end{itemize}
+
+ \textbf{Developed an Intelligent Document Processing Pipeline using OCR and AI for Image Understanding}
+ \begin{itemize}
+    \itemsep -3pt {}
+     \item Built an end-to-end OCR and semantic-analysis pipeline for images from PDFs, documents, spreadsheets, and handwritten notes.
+    \item Leveraged Microsoft Document Intelligence and Computer Vision for high-accuracy text extraction across diverse formats and qualities.
+\end{itemize}
+
+ \textbf{Engineered an Enterprise-Grade, Multi-Agent RAG Chatbot System}
+ \begin{itemize}
+    \itemsep -3pt {}
+     \item Architected a Multi-Agent RAG chatbot with a document pipeline supporting 10+ formats (PDF, Excel, images, audio, video) using advanced chunking \& embedding strategies.
+     \item Deployed a scalable cloud-native solution on Azure Container Apps (microservices) supporting thousands of concurrent users with sub-second response times.
+     \item Built agent orchestration via LangGraph with specialized agents (RAG Planner, CSV, PDF Analysis, Web Search, QA Evaluation), intelligent routing, and multi-modal content synthesis.
+\end{itemize}
+
+\textbf{iTMS – MCP-Enabled Intelligent Ticket Management with Outlook \& SharePoint}  
+\begin{itemize}
+    \itemsep -3pt {}
+    \item Implemented MCP integrations with Outlook and SharePoint to auto-read emails and call transcripts, cutting \textasciitilde70\% of manual email-review and ticket-creation effort.
+    \item Built an AI ticket-lifecycle system (LangChain, LangGraph) to detect follow-up threads, dedupe tickets, auto-categorize issues, and manage parent--child tickets with minimal intervention.
+    \item Reused MCP server tools and an agent architecture to cut \textasciitilde40\% of coding effort while enabling autonomous retrieval, response drafting, and SLA-driven B2B support.
+\end{itemize}
+
+%------------------------------------------------------------------------------------------------------
+
+\textbf{AI Engineer } - Bluekyte.AI (Hyderabad, India) \hfill Aug 2024 - Dec 2024\\
+\textbf{LLM fine-tuning}
+ \begin{itemize}
+    \itemsep -3pt {} 
+     \item Generated and processed a 9.75M-token dataset from 15 Indian law textbooks for continual pretraining.
+    \item Engineered LoRA continual pretraining of LLaMA3 8B on a custom dataset using A100 GPUs (20+ hrs).
+ \end{itemize}
+\textbf{Document Processing Chatbot}
+ \begin{itemize}
+    \itemsep -3pt {} 
+     \item Built a chatbot that processes and analyzes user-uploaded documents/folders using Claude 3.5 for high-accuracy, context-aware insights.
+    \item Used Amazon S3 for secure, scalable document storage and efficient real-time access.
+     \item Created an intuitive Streamlit frontend for seamless document uploads and chatbot interaction.
+ \end{itemize}
+
+\textbf{Application Developer and AWS Solution Architect} \hfill July 2022 - Feb 2024\\
+{AIML Data Analytics Solutions Pvt Ltd (Open Data Fabric)} \hfill \textit{Bengaluru, India}
+
+ \textbf{Customer Engagement System - Kollect AI (AWS Serverless Architecture) } 
+ \begin{itemize}
+    \itemsep -3pt {} 
+     \item Developed an end-to-end customer engagement system across SMS, WhatsApp, Email, and IVR\textsuperscript{1} channels using AWS, Twilio, and Pinpoint for versatile user interactions.
+\item Implemented cross-channel callback tracking and configured Power BI reporting to drive data-driven communication strategy improvements.
+\item Conducted load testing to optimize the architecture, \textbf{improving responsiveness by 30\%}.
+ \end{itemize}
+\textbf{ Deployment - Kollect AI (Devops)   } 
+ \begin{itemize}
+    \itemsep -3pt {} 
+     \item Used Terraform to define and provision AWS resources for repeatable, maintainable infrastructure deployments.
+     \item Built CI/CD pipelines automating deployments and integrating version control, reducing errors and improving workflows.
+ \end{itemize}
+
+ \textbf{Sign-up \& Template Management Module - Kollect AI (Django APIs)  } 
+ \begin{itemize}
+    \itemsep -3pt {} 
+     \item Built Kollect AI's signup module (DRF, advanced authentication) for secure registration, plus a template-management module with CRUD operations and a streamlined two-way approval workflow.
+     \item Developed the template management module within Kollect AI, allowing users to perform CRUD\textsuperscript{3} operations on communication templates. Streamlined the approval process for templates, including two-way interactions. 
+ \end{itemize}
+
+ \end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	EDUCATION SECTION
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Education}
+
+\begin{center}
+    \begin{tabular}{cccc}
+        
+        \textbf{Program} & \textbf{Institute} & \textbf{Year} \\
+        
+        BTech + MTech Dual Degree in Ocean Engg  & Indian Institute of Technology Madras    & 2022 \\
+        
+    \end{tabular}
+\end{center}
+
+\end{rSection}
+\hline
+
+\vspace*{\fill} % Add space above the line
+\hline
+\hspace{0.5em}\tiny{Abbreviations: 1.IVR - Interactive Voice Response, 2.EDA - Exploratory data analysis, 3.LLM - large language model, 4.RAG - Retrieval-Augmented Generation}\hspace{0.5em}, 5. Model Context Protocol
+
+\end{document}
