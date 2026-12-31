@@ -496,7 +496,7 @@ Your logo library is already built, so v1 uses it. Testimonials and certificatio
 | Issue | What to do |
 |---|---|
 | **Several concurrent roles** (updated 22 Dec 2026) | Bridgetown ended on 30 Nov 2026. Masai, ShaktyAI, Balihans and MentionNow at once can still read as divided focus. Show past employment in the timeline and keep the rest in a "Teaching and consulting" group. |
-| ~~A six-month gap, Feb–Aug 2024~~ **Resolved 24 Sep 2026** | There is no gap: Bluekyte ran Feb–Dec 2024, straight after Open Data Fabric ended in Feb 2024. The earlier portfolio file had the wrong start month. |
+| **A six-month gap, Feb–Aug 2024** (updated 31 Dec 2026) | Dates confirmed: Open Data Fabric ended in Feb 2024 and Bluekyte ran Aug–Dec 2024. This replaces the 24 Sep note that had Bluekyte starting in February. Have a one-line answer ready for the gap. |
 | **"Senior" for seven months** (May – Nov 2026) | The title is real. Make the page show senior behaviour to back it: decisions and trade-offs, mentoring (your teaching), owning the full lifecycle, and measuring results. |
 | **Soft performance claims** | "Designed to support thousands of concurrent users with sub-second response targets" is a goal, not a result. Replace it with what a load test actually measured, or label it clearly as a design target. |
 | **Dated model names** | Keep them in case studies, with dates. They were accurate then. Make the Stack section name model families instead, and let /now show current work. |

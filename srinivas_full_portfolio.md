@@ -1396,7 +1396,7 @@ Serverless  Containers
 
 ## AI Engineer
 ### Bluekyte.AI
-**February 2024 — December 2024**
+**August 2024 — December 2024**
 
 **Product:** Counsello AI — AI-enabled legal research assistant  
 **Legal entity:** Nostradamus Technologies Private Limited

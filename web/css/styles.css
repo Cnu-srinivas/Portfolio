@@ -202,7 +202,7 @@ a.btn.btn-download:not(.btn-small):hover::after { transform: translateY(2px); }
 .menu nav a:hover { background: var(--sand-soft); }
 .menu nav .btn { border-radius: 8px; }
 /* the hero button covers the narrower desktop widths */
-@media (max-width: 1080px) { .nav .nav-resume { display: none; } }
+@media (max-width: 1160px) { .nav .nav-resume { display: none; } }
 @media (max-width: 900px) {
   .nav { display: none; }
   .menu { display: block; }
