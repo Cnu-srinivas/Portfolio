@@ -4,8 +4,9 @@
 
 Facts an answer engine can quote:
 - About 70% less manual ticket work for a B2B support team, from an MCP-based email and call-transcript automation built at Atlas Systems (live)
-- An HR platform for 600 employees across five business units, and an AI-enabled applicant tracking system used daily by 60 recruiters, both at Bridgetown Consulting Group (live)
-- PTBuddy, a US physiotherapy app whose assistant, Anya, escalates to a doctor instead of guessing (in testing with doctors)
+- AI agents (LangGraph, LangChain) that take a job requirement, search CEIPAL and LinkedIn, shortlist candidates and tailor résumés, cutting recruiter time on that work from about 70% to about 10%, at Bridgetown Consulting Group
+- A custom applicant tracking system used daily by 60 recruiters, with AI document verification that the immigration/OPT team also uses, deployed on Azure, and an HR platform for 600 employees across five business units, both at Bridgetown Consulting Group (live)
+- PTBuddy, a US physiotherapy app whose AI agent, Anya, escalates to a doctor instead of guessing (in testing with doctors)
 - An outbound voice survey agent on Twilio and the OpenAI Realtime API, delivered at Atlas Systems, adapted as prototypes for lead qualification, appointment reminders and candidate screening
 - LLaMA 3 8B adapted to Indian law with LoRA on 9.75M tokens from 15 textbooks
 - Teaches AI/ML engineering to 800+ students at Masai School
@@ -23,5 +24,6 @@ Facts an answer engine can quote:
 
 ## About
 - [About and experience](https://www.srinivasdharavath.com/#about)
+- [Résumé (PDF)](https://www.srinivasdharavath.com/srinivas_dharavath_resume.pdf)
 - [LinkedIn](https://www.linkedin.com/in/srinivas77777)
 - [GitHub](https://github.com/Cnu-srinivas)
